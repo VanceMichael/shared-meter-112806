@@ -1,0 +1,42 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/billing/invoices/INV77",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "ref": "INV77",
+            "tenant": "TEN01",
+            "closed": true,
+            "fen": 730,
+            "revision": "DEC-A",
+            "postingId": "GL47"
+          }
+        ]
+      ],
+      "notes": "财务确认 closed 后不能改原凭条，只接其关联调整。"
+    },
+    {
+      "method": "POST",
+      "path": "/billing/adjustments",
+      "request": {
+        "requestRef": "D77",
+        "invoice": "INV77",
+        "creditFen": 260
+      },
+      "responses": [
+        [
+          202,
+          {
+            "postingId": "GL52",
+            "posted": false
+          }
+        ]
+      ],
+      "notes": "收件号非入账，按 postingId 匹配随后从财务导入的凭证。"
+    }
+  ]
+}

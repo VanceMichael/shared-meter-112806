@@ -1,0 +1,44 @@
+{
+  "positions": {
+    "M": "building",
+    "N": "east-shop"
+  },
+  "shopSqm": {
+    "east-shop": 100,
+    "west-shop": 80
+  },
+  "switches": [
+    {
+      "position": "M",
+      "old": "M4",
+      "new": "M5",
+      "at": "2026-12-11T00:00:00+08:00"
+    }
+  ],
+  "multiplier": {
+    "M4": 1,
+    "M5": 2,
+    "N2": 1
+  },
+  "owners": [
+    {
+      "unit": "west-shop",
+      "begin": "2026-12-01",
+      "end": "2026-12-21",
+      "payer": "LANDLORD"
+    },
+    {
+      "unit": "east-shop",
+      "begin": "2026-12-01",
+      "end": "2026-12-08",
+      "payer": "TEN01"
+    },
+    {
+      "unit": "east-shop",
+      "begin": "2026-12-08",
+      "end": "2026-12-21",
+      "payer": "TEN02"
+    }
+  ],
+  "allocation": "账期内按相邻可用的读数对齐区段。可暂按相邻两读数间时间均匀用量拆分缺失边界。同一区段公摊与区段内各占用面积乘小时之比一致，空置计业主。费率每 1000 升 380 分，每付款方每账期合计向下取整。"
+}
